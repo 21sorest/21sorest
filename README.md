@@ -1,6 +1,6 @@
 ### atharva
 
-cs researcher at iiit hyderabad. i make apps, mostly with friends.
+cs research student at iiit hyderabad. i make apps, mostly with friends.
 
 <br>
 
