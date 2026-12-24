@@ -1,5 +1,3 @@
-<a href="https://wall.your-wall.workers.dev"><img src="wall.jpg" width="100%" alt="TheWall: a wall of album covers built from a Spotify playlist"></a>
-
 ### atharva
 
 i make apps, mostly with friends.
